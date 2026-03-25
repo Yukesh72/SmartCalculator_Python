@@ -1,0 +1,7 @@
+Divide :2.0 / 2.0 = 1.0
+Power of :3.0 ** 3.0 = 27.0
+Power of :4.0 ** 3.0 = 64.0
+Square root of 25.0 = 5.0
+
+Power of :3.0 ** 3.0 = 27.0
+Power of :3.0 ** 4.0 = 81.0
